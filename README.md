@@ -6,12 +6,12 @@ This repository contains the solution to **Assignment 2** of the **Simulation & 
 
 | Field | Details |
 |---|---|
-| **Name** | Ankush Gautam |
-| **Roll Number** | 102316016 |
+| **Name** | Suryansh |
+| **Roll Number** | 102316055 |
 | **Subject** | Simulation & Modelling |
 | **Elective** | Cloud Computing |
 | **Year** | 4th Year |
-| **Batch** | 4Q17 |
+| **Batch** | 4Q18 |
 
 ## Repository Contents
 
@@ -23,5 +23,5 @@ This repository is maintained for academic purposes and contains the submitted w
 
 ---
 
-**Submitted by:** Ankush Gautam  
-**Roll Number:** 102316016
+**Submitted by:** Suryansh  
+**Roll Number:** 102316055
